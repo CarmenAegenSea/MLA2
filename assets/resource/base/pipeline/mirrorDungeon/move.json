@@ -1,0 +1,44 @@
+{
+    "MoveLeft": {
+        "desc": "向左移动",
+        "action": {
+            "type": "ClickKey",
+            "param": {
+                "key": [
+                    105
+                ]
+            }
+        },
+        "next": [
+            "EnterContinue"
+        ]
+    },
+    "MoveRight": {
+        "desc": "向右移动",
+        "action": {
+            "type": "ClickKey",
+            "param": {
+                "key": [
+                    106
+                ]
+            }
+        },
+        "next": [
+            "EnterContinue"
+        ]
+    },
+    "MoveForWaed": {
+        "desc": "向前移动",
+        "action": {
+            "type": "ClickKey",
+            "param": {
+                "key": [
+                    103
+                ]
+            }
+        },
+        "next": [
+            "EnterContinue"
+        ]
+    }
+}
