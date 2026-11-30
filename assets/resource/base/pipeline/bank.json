@@ -78,5 +78,30 @@
             "End_icon",
             "P_icon"
         ]
+    },
+    "End_icon": {
+        "desc": "结束结算",
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": ["sumLight/victory.png"],
+                "roi": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "ClickKey",
+            "param": {
+                "key": 32
+            }
+        },
+        "next": [
+            "ConfirmBank"
+        ]
     }
 }
