@@ -1,5 +1,94 @@
 {
     "Bond": {
-        "desc": "纽带采光"
+        "desc": "纽带采光",
+        "next": [
+            "DriverSeatBond"
+        ]
+    },
+    "DriverSeatBond": {
+        "desc": "进入驾驶席Bond",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    935, 
+                    600, 
+                    100, 
+                    100
+                ],
+                "expected": ["驾驶席"],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["SunLightIconBond"]
+    },
+    "SunLightIconBond": {
+        "desc": "进入采光界面Bond",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    350, 
+                    70, 
+                    200, 
+                    200
+                ],
+                "expected": ["采光"],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "GetBond"
+        ]
+    },
+    "GetBond": {
+        "desc": "点击Bond",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    350, 
+                    70, 
+                    200, 
+                    200
+                ],
+                "expected": ["采光"],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "BondIcon"
+        ]
+    },
+    "BondIcon": {
+        "desc": "点击进入Bond关卡",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "expected": ["进入"],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "BeginIcon"
+        ]
     }
 }

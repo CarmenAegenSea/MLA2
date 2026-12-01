@@ -27,7 +27,7 @@
             "EnterContinue"
         ]
     },
-    "MoveForWaed": {
+    "MoveForward": {
         "desc": "向前移动",
         "action": {
             "type": "ClickKey",
