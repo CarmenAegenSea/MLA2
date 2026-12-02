@@ -67,7 +67,11 @@
         },
         {
             "name": "经验采光",
-            "entry": "Driver_seat"
+            "entry": "Experience"
+        },
+        {
+            "name": "纽带采光",
+            "entry": "Bond"
         },
         {
             "name": "清理通信证任务",
