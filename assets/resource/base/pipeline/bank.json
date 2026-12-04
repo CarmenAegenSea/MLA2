@@ -4,7 +4,10 @@
         "action": {
             "type": "Click",
             "param": {
-                "target": [830, 660]
+                "target": [
+                    830,
+                    660
+                ]
             }
         }
     },
@@ -13,7 +16,10 @@
         "action": {
             "type": "Click",
             "param": {
-                "target": [20, 20]
+                "target": [
+                    20,
+                    20
+                ]
             }
         }
     },
@@ -21,7 +27,7 @@
         "desc": "Enter",
         "action": {
             "type": "ClickKey",
-            "param":{
+            "param": {
                 "key": [
                     13
                 ]
@@ -32,10 +38,15 @@
         "desc": "Esc",
         "action": {
             "type": "ClickKey",
-            "param":{
-                "key": []
+            "param": {
+                "key": [
+                    1
+                ]
             }
-        }
+        },
+        "next": [
+            "Bank"
+        ]
     },
     "SpaceBank": {
         "desc": "Space",
@@ -50,19 +61,27 @@
         "desc": "点击确认返回玻璃窗",
         "recognition": {
             "type": "OCR",
-            "param":{
-                "roi":[
+            "param": {
+                "roi": [
                     0,
                     0,
                     0,
                     0
                 ],
-                "expected": ["确认", "Confirm", "確認", "확인"]
+                "expected": [
+                    "确认",
+                    "Confirm",
+                    "確認",
+                    "확인"
+                ]
             }
         },
         "action": {
             "type": "Click"
-        }
+        },
+        "next": [
+            "EscBank"
+        ]
     },
     "EnterContinue": {
         "desc": "按下Enter并继续",
@@ -82,22 +101,25 @@
     "End_icon": {
         "desc": "结束结算",
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "OCR",
             "param": {
-                "template": ["sumLight/victory.png"],
                 "roi": [
                     0,
                     0,
                     0,
                     0
                 ],
-                "threshold": 0.6
+                "expected": [
+                    "VICTORY"
+                ]
             }
         },
         "action": {
             "type": "ClickKey",
             "param": {
-                "key": 32
+                "key": [
+                    57
+                ]
             }
         },
         "next": [
