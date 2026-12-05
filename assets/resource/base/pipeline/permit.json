@@ -1,0 +1,286 @@
+{
+    "Permit_icon": {
+        "desc": "通行证图标",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    950,
+                    250,
+                    170,
+                    25
+                ],
+                "expected": [
+                    "2026.9.17"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["DayTaskIcon"]
+    },
+    "DayTaskIcon": {
+        "desc": "每日任务图标",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    300,
+                    30,
+                    200,
+                    100
+                ],
+                "expected": [
+                    "通行证任务",
+                    "Task",
+                    "任務",
+                    "작업"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearDailytask1"]
+    },
+    "ClearDailytask1": {
+        "desc": "清除每日任务1",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "制作脑啡肽模块1次"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearDailytask2"]
+    },
+    "ClearDailytask2": {
+        "desc": "清除每日任务2",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "清剿经验采光1次"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearDailytask3"]
+    },
+    "ClearDailytask3": {
+        "desc": "清除每日任务3",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "清剿纺锤采光1次"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearDailytask4"]
+    },
+    "ClearDailytask4": {
+        "desc": "清除每日任务4",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "清剿2次任意关卡"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearDailytask5"]
+    },
+    "ClearDailytask5": {
+        "desc": "清除每日任务5",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "击败10个敌人"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["WeekTaskIcon"]
+    },
+    "WeekTaskIcon": {
+        "desc": "每周任务图标",
+        // "recognition": {
+        //     "type": "OCR",
+        //     "param": {
+        //         "roi": [
+        //             240,
+        //             330,
+        //             60,
+        //             140
+        //         ],
+        //         "expected": [
+        //             "周常任务"
+        //         ]
+        //     }
+        // },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    270,
+                    400
+                ]
+            }
+        },
+        "next": ["ClearWeeklytask1"]
+    },
+    "ClearWeeklytask1": {
+        "desc": "清除每周任务1",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "清剿经验采光5次"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearWeeklytask2"]
+    },
+    "ClearWeeklytask2": {
+        "desc": "清除每周任务2",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "清剿纺锤采光5次"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearWeeklytask3"]
+    },
+    "ClearWeeklytask3": {
+        "desc": "清除每周任务3",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "清剿10次任意关卡"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearWeeklytask4"]
+    },
+    "ClearWeeklytask4": {
+        "desc": "清除每周任务4",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "击败100个敌人"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": ["ClearWeeklytask5"]
+    },
+    "ClearWeeklytask5": {
+        "desc": "清除每周任务5",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    330,
+                    170,
+                    400,
+                    450
+                ],
+                "expected": [
+                    "进入镜像迷宫1次"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "EscBank"
+        ]
+    }
+}
