@@ -11,9 +11,9 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    935, 
-                    600, 
-                    100, 
+                    935,
+                    600,
+                    100,
                     100
                 ],
                 "expected": ["驾驶席"],
@@ -31,9 +31,9 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    350, 
-                    70, 
-                    200, 
+                    350,
+                    70,
+                    200,
                     200
                 ],
                 "expected": ["采光"],
@@ -53,9 +53,9 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    350, 
-                    70, 
-                    200, 
+                    350,
+                    70,
+                    200,
                     200
                 ],
                 "expected": ["采光"],
@@ -66,29 +66,7 @@
             "type": "Click"
         },
         "next": [
-            "BondIcon"
-        ]
-    },
-    "BondIcon": {
-        "desc": "点击进入Bond关卡",
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    0,
-                    0,
-                    0,
-                    0
-                ],
-                "expected": ["进入"],
-                "threshold": 0.6
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "BeginIcon"
+            "EnterIcon"
         ]
     }
 }

@@ -125,5 +125,48 @@
         "next": [
             "ConfirmBank"
         ]
+    },
+    "EnterIcon": {
+        "desc": "点击进入关卡",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    600,
+                    100,
+                    700,
+                    525
+                ],
+                "expected": ["进入"],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "BeginIcon",
+            "EnterEnterIcon"
+        ]
+    },
+    "EnterEnterIcon": {
+        "desc": "确认进入关卡",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    600,
+                    100,
+                    700,
+                    525
+                ],
+                "expected": ["进入"],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": []
     }
 }

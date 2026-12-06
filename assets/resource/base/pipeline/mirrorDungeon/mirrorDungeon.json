@@ -1,0 +1,52 @@
+{
+    "MirrorDungeon": {
+        "desc": "进入镜像迷宫",
+        "next": [
+            "DriverSeatDungeon"
+        ]
+    },
+    "DriverSeatDungeon": {
+        "desc": "主页面进入驾驶席",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    935,
+                    600,
+                    100,
+                    100
+                ],
+                "expected": ["驾驶席"],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "MirrorDungeonIcon"
+        ]
+    },
+    "MirrorDungeonIcon": {
+        "desc": "进入镜像迷宫界面",
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    350,
+                    70,
+                    200,
+                    200
+                ],
+                "expected": ["进入"],
+                "threshold": 0.6
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "EnterMirrorDungeon"
+        ]
+    }
+}

@@ -64,27 +64,7 @@
                 "duration": 300
             }
         },
-        "next": ["Experience_icon"]
-    },
-    "Experience_icon": {
-        "desc": "点击进入经验关卡",
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    600,
-                    100,
-                    700,
-                    525
-                ],
-                "expected": ["进入"],
-                "threshold": 0.6
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": ["BeginIcon"]
+        "next": ["EnterIcon"]
     },
     "BeginIcon": {
         "desc": "开始战斗",
