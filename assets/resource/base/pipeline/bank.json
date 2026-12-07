@@ -145,6 +145,7 @@
             "type": "Click"
         },
         "next": [
+            "EnterIcon",
             "BeginIcon",
             "EnterEnterIcon"
         ]

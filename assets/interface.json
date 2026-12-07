@@ -89,6 +89,113 @@
         {
             "name": "ConfirmBank",
             "entry": "ConfirmBank"
+        },
+        {
+            "name": "选择祝福",
+            "entry": "Grace",
+            "option": [
+                "blessings"
+            ]
         }
-    ]
+    ],
+    "option": {
+        "blessings": {
+            "type": "checkbox",
+            "label": "选择要获取的祝福",
+            "description": "勾选祝福编号 1–10。点击位置暂用 [0,0,0,0] 占位，需按实际界面坐标替换。",
+            "cases": [
+                {
+                    "name": "1",
+                    "label": "祝福 1",
+                    "pipeline_override": {
+                        "Blessing1": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "2",
+                    "label": "祝福 2",
+                    "pipeline_override": {
+                        "Blessing2": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "3",
+                    "label": "祝福 3",
+                    "pipeline_override": {
+                        "Blessing3": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "4",
+                    "label": "祝福 4",
+                    "pipeline_override": {
+                        "Blessing4": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "5",
+                    "label": "祝福 5",
+                    "pipeline_override": {
+                        "Blessing5": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "6",
+                    "label": "祝福 6",
+                    "pipeline_override": {
+                        "Blessing6": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "7",
+                    "label": "祝福 7",
+                    "pipeline_override": {
+                        "Blessing7": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "8",
+                    "label": "祝福 8",
+                    "pipeline_override": {
+                        "Blessing8": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "9",
+                    "label": "祝福 9",
+                    "pipeline_override": {
+                        "Blessing9": {
+                            "enabled": true
+                        }
+                    }
+                },
+                {
+                    "name": "10",
+                    "label": "祝福 10",
+                    "pipeline_override": {
+                        "Blessing10": {
+                            "enabled": true
+                        }
+                    }
+                }
+            ],
+            "default_case": []
+        }
+    }
 }

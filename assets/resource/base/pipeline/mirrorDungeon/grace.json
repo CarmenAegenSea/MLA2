@@ -1,0 +1,180 @@
+{
+    "Grace": {
+        "desc": "选择祝福",
+        "next": [
+            "Blessing1",
+            "Blessing2",
+            "Blessing3",
+            "Blessing4",
+            "Blessing5",
+            "Blessing6",
+            "Blessing7",
+            "Blessing8",
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing1": {
+        "desc": "点击祝福 1",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing2",
+            "Blessing3",
+            "Blessing4",
+            "Blessing5",
+            "Blessing6",
+            "Blessing7",
+            "Blessing8",
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing2": {
+        "desc": "点击祝福 2",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing3",
+            "Blessing4",
+            "Blessing5",
+            "Blessing6",
+            "Blessing7",
+            "Blessing8",
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing3": {
+        "desc": "点击祝福 3",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing4",
+            "Blessing5",
+            "Blessing6",
+            "Blessing7",
+            "Blessing8",
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing4": {
+        "desc": "点击祝福 4",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing5",
+            "Blessing6",
+            "Blessing7",
+            "Blessing8",
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing5": {
+        "desc": "点击祝福 5",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing6",
+            "Blessing7",
+            "Blessing8",
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing6": {
+        "desc": "点击祝福 6",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing7",
+            "Blessing8",
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing7": {
+        "desc": "点击祝福 7",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing8",
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing8": {
+        "desc": "点击祝福 8",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing9",
+            "Blessing10"
+        ]
+    },
+    "Blessing9": {
+        "desc": "点击祝福 9",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        },
+        "next": [
+            "Blessing10"
+        ]
+    },
+    "Blessing10": {
+        "desc": "点击祝福 10",
+        "enabled": false,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [0, 0, 0, 0]
+            }
+        }
+    }
+}
